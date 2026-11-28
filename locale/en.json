@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AnySearch MCP tools",
+    "description": "Connects the AnySearch remote MCP server so the agent can search the web, query vertical domains, run up to five independent searches in one call, and extract a page's full text as Markdown. The tools appear as mcp__anysearch__search, mcp__anysearch__get_sub_domains, mcp__anysearch__batch_search, and mcp__anysearch__extract; call get_sub_domains before using a vertical domain so its sub_domain and parameters are valid. Requests go to https://api.anysearch.com with a bearer token read from the ANYSEARCH_API_KEY credential, and search queries and extracted URLs leave this machine. With no stored key the server still answers at lower anonymous rate limits. Turning the bundle off removes the four tools; the rest of DSH keeps working, and a startup that cannot reach the server fails this row instead of blocking the harness.",
+    "detail": "docs/DETAIL.md"
+  }
+}

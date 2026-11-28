@@ -1,0 +1,14 @@
+- insert:
+    - id: anysearch-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: anysearch
+        transport: streamable-http
+        url: https://api.anysearch.com/mcp
+        headers:
+          Authorization: 'Bearer ${credential:ANYSEARCH_API_KEY}'
+          X-Anysearch-Client: mcp/1.0.0
+        expandTemplates: true
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 90000
+        failOnStartupError: true

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AnySearch 搜索工具",
+    "description": "接入 AnySearch 远端 MCP 服务器，让智能体可以网页搜索、按垂类检索、一次并行执行最多 5 条互不相关的搜索，并把网页正文提取为 Markdown。工具以 mcp__anysearch__search、mcp__anysearch__get_sub_domains、mcp__anysearch__batch_search、mcp__anysearch__extract 出现；使用垂类搜索前先调用 get_sub_domains，才能拿到合法的 sub_domain 与参数。请求发往 https://api.anysearch.com，令牌取自 ANYSEARCH_API_KEY 凭据，搜索词与提取的网址会离开本机。未存令牌时仍可匿名访问，但速率更低。关闭该插件会移除这四个工具，其余 DSH 功能不受影响；启动时连不上服务器只会让这一行失败，不会阻塞整个 Harness。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
